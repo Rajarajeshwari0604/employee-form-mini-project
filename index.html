@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Employee Form</h1>
+
+    <form id="employeeForm">
+      
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter full name">
+
+      <label>Department</label>
+      <input type="text" id="department" placeholder="Enter department">
+
+      <label>About Yourself</label>
+      <textarea id="about" placeholder="Brief description"></textarea>
+
+      <label>Do you exercise at home?</label>
+      <div class="inline">
+        <input type="radio" name="exercise" value="Yes"> Yes
+        <input type="radio" name="exercise" value="No"> No
+      </div>
+
+      <label>Preferred Learning Resources</label>
+      <div class="inline">
+        <input type="checkbox" value="Books"> Books
+        <input type="checkbox" value="Online Resources"> Online
+        <input type="checkbox" value="Apps"> Apps
+        <input type="checkbox" value="Magazines"> Magazines
+      </div>
+
+      <label>Favourite Movie Genre</label>
+      <select id="genre">
+        <option value="">Select</option>
+        <option>Comedy</option>
+        <option>Action</option>
+        <option>Romance</option>
+        <option>Thriller</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
